@@ -19,7 +19,7 @@
     "@mui/x-tree-view": "^8.5.2",
     "@react-spring/web": "^10.0.1",
     "dayjs": "^1.11.13",
-    "next": "15.3.3",
+    "next": "15.4.7",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
